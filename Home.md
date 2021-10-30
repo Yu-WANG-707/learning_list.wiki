@@ -44,3 +44,6 @@ Financial
 - Advanced Portfolio Construction and Analysis with Python, EDHEC Business School, Coursera
 - Topics in Mathematics with Applications in Finance, Fall 2013, MIT 18.S096. http://ocw.mit.edu/18-S096F13
 
+
+Books:
+- 
