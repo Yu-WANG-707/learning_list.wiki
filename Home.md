@@ -1,6 +1,6 @@
 
 
-Online courses:
+# Online courses
 
 Data Science:
 - Mining Massive Dataset, Stanford University, Youtube
@@ -45,7 +45,7 @@ Financial
 - Topics in Mathematics with Applications in Finance, Fall 2013, MIT 18.S096. http://ocw.mit.edu/18-S096F13
 
 
-Books:
+# Books
 
 
 Finance
