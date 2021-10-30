@@ -2,6 +2,9 @@
 
 Online courses:
 
-- MIT 18.S096 Topics in Mathematics with Applications in Finance, Fall 2013
-<br>
-http://ocw.mit.edu/18-S096F13
+- Topics in Mathematics with Applications in Finance, Fall 2013, MIT 18.S096. http://ocw.mit.edu/18-S096F13
+
+- Hadoop Platform and Application Framework, University of California San Diego, Coursera
+
+- Big Data Essentials: HDFS, MapReduce and Spark RDD, Yandex, Coursera
+
