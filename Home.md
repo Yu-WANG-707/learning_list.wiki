@@ -36,7 +36,7 @@ CS
 - Computation Structures, Spring 2017, MIT 6.004, https://ocw.mit.edu/6-004S17
 
 Coding
-- Python Classes and Inheritance, University if Michigan, Coursera
+- Python Classes and Inheritance, University of Michigan, Coursera
 
 Financial
 - Financial Markets, Yale University, Coursera
