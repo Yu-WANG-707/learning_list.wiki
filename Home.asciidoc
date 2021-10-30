@@ -8,3 +8,37 @@ Online courses:
 
 - Big Data Essentials: HDFS, MapReduce and Spark RDD, Yandex, Coursera
 
+- Applied Social Network Analysis in Python, University of Michigan, Coursera
+
+- Practical Time Series Analysis, The State University of New York, Coursera
+
+- Neural Networks and Deep Learning | Sequences Models | Improving Neural Networks |CNN, DeepLearning.AI, Coursera
+
+- Divide and Conquer, Sorting and Searching, and Randomized Algorithms, Stanford University, Coursera
+- Algorithms, Part I, Princeton University, Coursera
+- Design and Analysis of Algorithms, MIT 6.046J, Spring 2015, http://ocw.mit.edu/6-046JS15
+
+- Financial Engineering and Risk Management Part I & II, Columbia University, Coursera
+
+- Advanced Portfolio Construction and Analysis with Python, EDHEC Business School, Coursera
+
+- Financial Markets, Yale University, Coursera
+
+- Python Classes and Inheritance, University if Michigan, Coursera
+
+- Machine Learning, Stanford University, Coursera
+
+- Introduction to High-Performance and Parallel Computing, University of Colorado Boulder, Coursera
+- Intro to the Class - Intro to Parallel Programming, Udacity, Youtube
+- Python Threading Tutorial: Run Code Concurrently Using the Threading Module & other videos, Corey Schefar, Youtube
+
+- Introduction to TensorFlow For Artificial Intelligence, Machine Learning and Deep Learning, DeepLearning.AI, Coursera
+
+- Computation Structures, Spring 2017, MIT 6.004, https://ocw.mit.edu/6-004S17
+
+- Mining Massive Dataset, Stanford University, Youtube
+
+
+- Reinforcement Learning Course by David Silver, DeepMind, Youtube
+
+- Convolutional Neural Networks for Visual Recognition (Adversarial Generative Models), Stanford University, http://cs231n.stanford.edu/
