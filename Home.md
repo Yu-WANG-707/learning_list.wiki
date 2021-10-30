@@ -46,4 +46,10 @@ Financial
 
 
 Books:
-- 
+
+
+Finance
+- Options, Futures and Other Derivatives, Hull J.C.
+- Stochastic Calculus for Finance, I & II, Steven E. Shreve
+- Option Volatility and Pricing - Advanced Trading Strategies and Techniques, Sheldon Natenberg
+
