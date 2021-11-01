@@ -13,6 +13,7 @@ Big Data
 
 ML
 - Machine Learning, Stanford University, Coursera
+- Mitesh Khapra Deep Learning, Youtube
 - Neural Networks and Deep Learning | Sequences Models | Improving Neural Networks |CNN, DeepLearning.AI, Coursera
 - Introduction to TensorFlow For Artificial Intelligence, Machine Learning and Deep Learning, DeepLearning.AI, Coursera
 
