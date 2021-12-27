@@ -62,8 +62,13 @@ Vol
 Rates
 - Interest Rate Modeling, Volume 1, 2, 3, Andersen, Leif B. G., Piterbarg
 
-Practice
-- A Practical Guide to Quantitative Finance Interviews, Xinfeng Zhou
-
 ML
 - Advances in Financial Machine Learning, Lopez de Prado, Marcos
+
+Portfolio
+- Advanced Portfolio Management - A Quant's Guide for Fundamental Investors, 
+
+Practice
+- A Practical Guide to Quantitative Finance Interviews, Xinfeng Zhou
+- Heard on the Street: Quantitative Questions from Wall Street Job Interviews, Timothy Falcon Crack
+
