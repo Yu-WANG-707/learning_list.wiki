@@ -39,7 +39,7 @@ CS
 Coding
 - Python Classes and Inheritance, University of Michigan, Coursera
 
-Financial
+Finance
 - Financial Markets, Yale University, Coursera
 - Financial Engineering and Risk Management Part I & II, Columbia University, Coursera
 - Advanced Portfolio Construction and Analysis with Python, EDHEC Business School, Coursera
@@ -50,7 +50,20 @@ Financial
 
 
 Finance
+Basics
 - Options, Futures and Other Derivatives, Hull J.C.
 - Stochastic Calculus for Finance, I & II, Steven E. Shreve
-- Option Volatility and Pricing - Advanced Trading Strategies and Techniques, Sheldon Natenberg
+- The Concepts and Practice of Mathematical Finance, Mark S. Joshi
 
+Vol
+- Option Volatility and Pricing - Advanced Trading Strategies and Techniques, Sheldon Natenberg
+- Stochastic Volatility Modeling - Lorenzo Bergomi
+
+Rates
+- Interest Rate Modeling, Volume 1, 2, 3, Andersen, Leif B. G., Piterbarg
+
+Practice
+- A Practical Guide to Quantitative Finance Interviews, Xinfeng Zhou
+
+ML
+- Advances in Financial Machine Learning, Lopez de Prado, Marcos
